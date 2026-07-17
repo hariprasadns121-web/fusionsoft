@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FusionCore Solutions | Engineering Tomorrow's Digital Products</title>
+  <meta name="description" content="FusionCore Solutions is a premium digital technology agency specializing in Custom Software, Cloud Infrastructure, Mobile Apps, and AI-Driven Automation.">
+  <meta name="keywords" content="Software Development, Next.js, AI Automation, Cloud Solutions, Tech Agency, Enterprise Systems">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="grid-bg">
+
+  <!-- ==========================================
+       BACKGROUND BLUR GLOWS
+       ========================================== -->
+  <div class="blur-glow glow-blue" style="top: 15%; left: 10%; width: 450px; height: 450px;"></div>
+  <div class="blur-glow glow-cyan" style="top: 50%; right: 10%; width: 400px; height: 400px;"></div>
+  <div class="blur-glow glow-blue" style="bottom: 10%; left: 20%; width: 450px; height: 450px;"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="navbar">
+    <div class="max-width-wrapper nav-container">
+      <a href="#" class="logo">
+        <div class="logo-img">
+          <img src="logo.jpg" alt="FusionCore Solutions Logo">
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">FusionCore</span>
+          <span class="logo-sub">Solutions</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links">
+        <a href="#hero" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+          <!-- Moon Icon (Light mode default) -->
+          <svg class="theme-icon moon-icon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Sun Icon (Dark mode default) -->
+          <svg class="theme-icon sun-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn-cta">
+          <span>Get Started</span>
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+
+        <!-- Mobile toggle hamburger -->
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu" class="mobile-menu">
+    <ul class="mobile-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#solutions">Solutions</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#careers">Careers</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="hero" class="hero">
+    <div class="max-width-wrapper hero-grid">
+      <div class="hero-text reveal">
+        <div class="hero-tag">
+          <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          <span>Next-Gen Software Engineering Agency</span>
+        </div>
+        <h1 class="hero-title">
+          Engineering Tomorrow's <br>
+          <span class="hero-gradient">Digital Solutions</span> <br>
+          Today
+        </h1>
+        <p class="hero-desc">
+          We design, build, and deploy premium enterprise custom software, cloud architectures, and intelligence systems that turn ambitious concepts into industry leaders.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn-cta" style="padding: 14px 28px;">
+            <span>Get Started</span>
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#portfolio" class="btn-secondary">
+            <span>View Portfolio</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-graphic reveal" style="transition-delay: 0.15s;">
+        <div class="dashboard-mockup glass float-anim">
+          <div class="mockup-header">
+            <div class="dot-actions">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <span class="mockup-title">fusioncore-core-engine.sh</span>
+            <div style="width: 14px;"></div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-status">
+              <span>STATUS: ACTIVE</span>
+              <span class="status-blue">LATENCY: 12ms</span>
+            </div>
+            <div class="mockup-progress">
+              <div class="progress-label">
+                <span>Deploying System Clusters...</span>
+                <span class="status-green">100%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill"></div>
+              </div>
+            </div>
+            <div class="mockup-console">
+              <p>&gt; npm run initialize:core</p>
+              <p class="console-cyan">&gt; Loading Microservice Gateway on port: 8080</p>
+              <p class="console-green">&gt; Synced database tables (Neon PostgreSQL)</p>
+              <p>&gt; Cloudflare caching optimization: SUCCESS</p>
+            </div>
+            <div class="mockup-widgets">
+              <div class="widget-box">
+                <span class="widget-lbl">Build Time</span>
+                <span class="widget-val">0.034s</span>
+              </div>
+              <div class="widget-box">
+                <span class="widget-lbl">System Efficiency</span>
+                <span class="widget-val">99.98%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TRUSTED TECHNOLOGIES MARQUEE
+       ========================================== -->
+  <section class="tech-scroll">
+    <div class="tech-fade-left"></div>
+    <div class="tech-fade-right"></div>
+    <div class="tech-marquee">
+      <!-- 12 Items double repeated for infinite marquee -->
+      <!-- Python -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12.002 2c-1.802 0-3.376.12-4.664.382-2.128.43-2.973 1.577-3.23 3.666-.3 2.454-.308 4.2-.008 6.643.27 2.2 1.34 3.036 3.486 3.32v1.54c0 2.26 1.83 4.102 4.102 4.102h1.666c2.267 0 4.105-1.83 4.105-4.102v-1.63c2.09-.283 3.123-1.127 3.42-3.234.3-2.452.31-4.2.01-6.64-.263-2.125-1.34-2.966-3.48-3.26C16.12 2.12 14.375 2 12.002 2zm-1.815 2.18c.556 0 1.004.45 1.004 1.005 0 .555-.448 1.003-1.004 1.003-.556 0-1.005-.448-1.005-1.003 0-.556.45-1.005 1.005-1.005zm5.72 10.985c.557 0 1.006.45 1.006 1.005 0 .556-.45 1.004-1.005 1.004-.556 0-1.005-.448-1.005-1.004 0-.555.45-1.005 1.005-1.005z"/></svg><span class="tech-name">Python</span></div>
+      <!-- Java -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M6.16 19.347c-.524-.044-.925-.333-1.173-.836-.188-.382-.236-.612-.236-1.144 0-.495.056-.76.248-1.142.18-.36.425-.662.774-.962.387-.333.682-.444 1.258-.475.405-.022.443-.016.346.044-.247.16-.48.45-.606.757-.123.3-.122.86.002 1.157.086.204.306.495.485.642.13.107.12.115-.098.077a2.533 2.533 0 0 1-.954-.374l-.248-.157.042.278c.092.624.472 1.108 1.077 1.373.197.085.452.146.702.164l.278.02-.296-.046zm3.033-1.637c-.368-.224-.593-.6-.593-.996 0-.317.078-.507.29-.714.286-.28.874-.467 1.344-.43.51.04.856.273 1.026.69.176.435.088.948-.224 1.3-.323.366-.757.51-1.258.414a1.765 1.765 0 0 1-.585-.274zm-5.63 2.597c.07-.156.126-.3.126-.32 0-.022-.294-.047-.655-.054-1.393-.028-2.65-.638-3.048-1.48-.152-.323-.195-.502-.195-.827 0-.395.074-.633.275-.9.3-.4.8-.622 1.542-.68.647-.05 1.385.044 1.83.228l.26.108-.22.09c-.58.24-.968.65-1.07 1.144-.06.287-.018.66.11 1.01.12.333.268.513.567.688.192.11.203.11.135-.015-.1-.19-.115-.49-.036-.788.12-.46.467-.852 1.054-1.185.344-.194.502-.224 1.116-.216.713.007.822.028 1.144.2.395.213.623.518.718.966.073.344.02.668-.168.995-.276.48-.737.77-1.488.932-.472.102-1.306.1-1.688-.004l-.234-.064.21-.03c.5-.07.97-.243 1.305-.482.268-.192.428-.403.498-.655.073-.265.045-.557-.083-.82-.09-.188-.22-.326-.407-.44-.31-.193-.846-.223-1.26-.07a1.69 1.69 0 0 0-.916.744c-.218.423-.178.895.105 1.25.132.164.336.317.518.384l.117.042-.162.012a4.426 4.426 0 0 1-1.128-.08zm5.545-9.923c-.3-.895-.815-1.956-1.143-2.36-.184-.226-.226-.237-.323-.1-.082.11-.085.18-.01.554.062.308.204.887.318 1.294l.128.455-.262.158c-.378.23-.746.545-.96.822l-.128.167-.023-.274c-.035-.427.05-1.312.18-1.895.127-.565.345-1.203.486-1.428.14-.223.238-.3.447-.354.343-.09.73.1 1.28.625.594.57 1.173 1.47 1.34 2.083.05.182.02.2-.18.1-.482-.24-.766-.34-.925-.268l-.132.06.002.396v.397l.192.052c.236.065.748.065.986 0 .285-.078.6-.28.847-.542.428-.456.634-1.026.547-1.52-.083-.464-.32-.988-.707-1.56C14.773 2.87 13.91 2 12.83 2c-.628 0-1.168.4-1.64 1.218-.55.955-.837 2.12-.916 3.73-.046.906.035 2.11.182 2.668.083.315.093.38.04.305-.125-.178-.445-.487-.665-.64a4.137 4.137 0 0 0-.962-.516l-.28-.093.242-.178c.362-.266.69-.73.83-1.16.07-.222.062-.25-.06-.184-.258.14-.648.164-1.066.066-.757-.176-1.332-.733-1.564-1.513-.086-.29-.1-.41-.07-.585l.032-.19-.074.195c-.172.443-.195 1.05-.06 1.57.172.673.57 1.258 1.107 1.636l.288.204-.265-.015c-.655-.038-1.254.127-1.748.483l-.22.158-.024-.267C7.45 6.96 8.356 5 9.497 5c.42 0 .502.1.28.324-.127.127-.37.495-.542.818a7.018 7.018 0 0 0-.61 2.015l-.067.49-.245.1c-.556.223-.88.665-.916 1.242a1.365 1.365 0 0 0 .524 1.2c.414.306 1.026.438 1.62.35l.235-.036-.088.196c-.347.78-.962 1.458-1.688 1.867l-.23.13-.08-.184c-.116-.27-.123-.3-.07-.308.188-.027.5-.187.7-.357a1.69 1.69 0 0 0 .553-1.34c.002-.553-.2-.907-.655-1.135a2.53 2.53 0 0 0-1.173-.207c-.495.034-.903.228-1.196.574-.294.348-.396.793-.284 1.244.116.472.456.918.916 1.206.27.17.652.285 1.01.305l.245.015-.224.113c-.49.25-.82.686-.888 1.175l-.018.136-.184-.112a4.423 4.423 0 0 1-1.488-1.895l-.135-.357.245.015c.613.036 1.22-.09 1.7-.354.344-.19.5-.403.547-.736.07-.5-.132-1.026-.547-1.428-.48-.465-1.11-.645-1.748-.5-.262.06-.605.215-.84.382l-.18.128-.01-.266c-.035-1.08.435-2.26 1.218-3.084.285-.3.633-.564.915-.702l.246-.118-.18.06c-.502.164-1.026.545-1.42 1.042-.486.61-.758 1.348-.826 2.22l-.02.274.22-.204c.54-.492 1.196-.74 1.896-.714.61.023.955.19 1.173.57.17.294.195.63.076.994-.175.54-.64 1.026-1.185 1.244-.247.1-.648.13-1.01.077l-.248-.036.21-.19c.475-.436.757-.96.77-1.442.008-.344-.092-.544-.344-.68-.266-.145-.63-.16-.986-.046-.575.183-1.005.656-1.185 1.3-.086.305-.086.748.002 1.054.12.43.344.757.656.96.24.156.3.2.196.14-.15-.094-.37-.306-.486-.47-.215-.316-.27-.674-.184-1.144.116-.624.498-1.108 1.077-1.373.19-.085.44-.146.685-.164l.278-.02zm6.264 4.542c0 .485-.294.9-.766 1.135a2.53 2.53 0 0 1-1.173.207c-.495-.034-.903-.228-1.196-.574-.294-.348-.396-.793-.284-1.244.116-.472.456-.918.916-1.206.27-.17.652-.285 1.01-.305l.245-.015-.224-.113c-.49-.25-.82-.686-.888-1.175l-.018-.136-.184.112a4.423 4.423 0 0 0-1.488 1.895"/></svg><span class="tech-name">Java</span></div>
+      <!-- C# -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.26 13.91c-.96.09-1.92-.3-2.48-1.07-.63-.88-.63-2.39 0-3.26.54-.75 1.48-1.14 2.44-1.07.69.05 1.34.38 1.74.92l-1.03.77c-.24-.26-.64-.42-1-.41-.53-.02-.99.27-1.18.73-.29.7-.29 1.79 0 2.49.19.46.65.75 1.18.73.36.01.76-.15 1-.41l1.03.77c-.4.54-1.05.87-1.74.92zm7.42-3.1h-1.03v1.03h-1.03v-1.03h-1.03v-1.03h1.03v-1.03h1.03v1.03h1.03v1.03zm-.51-4.12h-1.03v1.03h-1.03v-1.03h-1.03v-1.03h1.03v-1.03h1.03v1.03h1.03v1.03z"/></svg><span class="tech-name">C#</span></div>
+      <!-- React -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M22 12c0-1.1-.38-2.12-1.02-3 .64-.88 1.02-1.9 1.02-3 0-2.2-2.36-4-5.26-4-1.28 0-2.46.36-3.4 1-.94-.64-2.12-1-3.4-1C4.36 2 2 3.8 2 6c0 1.1.38 2.12 1.02 3C2.38 9.88 2 10.9 2 12c0 2.2 2.36 4 5.26 4 1.28 0 2.46-.36 3.4-1 .94.64 2.12 1 3.4 1 5.64 0 8-1.8 8-4zm-14.74 2c-1.92 0-3.48-1.12-3.48-2.5s1.56-2.5 3.48-2.5 3.48 1.12 3.48 2.5-1.56 2.5-3.48 2.5zm6.96 0c-1.92 0-3.48-1.12-3.48-2.5s1.56-2.5 3.48-2.5 3.48 1.12 3.48 2.5-1.56 2.5-3.48 2.5z"/></svg><span class="tech-name">React</span></div>
+      <!-- Next.js -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.78 15.35L11.53 9.47v6.62H9.86V7.91h1.67l6.25 7.89V7.91h1.67v9.44h-1.67z"/></svg><span class="tech-name">Next.js</span></div>
+      <!-- Flutter -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M14.314 0L2.3 12l3.6 3.6 12.015-12.015zM21.7 12l-3.6-3.6L6.086 20.414l3.6 3.6z"/></svg><span class="tech-name">Flutter</span></div>
+      <!-- Node.js -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2L3.5 6.9v9.8L12 22l8.5-5.3V6.9L12 2zm-1.8 14.5v-7l5.2 3.2-5.2 3.8z"/></svg><span class="tech-name">Node.js</span></div>
+      <!-- MySQL -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 5.58 2 10c0 4.14 3.96 7.54 9 7.96v4.04l4-4 2 .5c2.76 0 5-2.24 5-5s-2.24-5-5-5c-.34 0-.68.04-1 .1C15.28 5.6 13.78 2 12 2z"/></svg><span class="tech-name">MySQL</span></div>
+      <!-- PostgreSQL -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10c0-1.42-.3-2.78-.83-4-.4-.9-.98-1.7-1.67-2.33C17.52 4.48 14.92 2 12 2zm1.5 15.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zm-5-3c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg><span class="tech-name">Postgres</span></div>
+      <!-- Docker -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M13.983 11.078h2.119c.102 0 .186-.083.186-.185V8.906c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.954-5.43h2.118c.103 0 .186-.083.186-.186V3.475c0-.103-.083-.186-.186-.186h-2.118c-.103 0-.186.083-.186.186v1.987c0 .103.083.186.186.186m0 2.728h2.118c.103 0 .186-.083.186-.186V6.204c0-.103-.083-.186-.186-.186h-2.118c-.103 0-.186.083-.186.186v1.987c0 .103.083.186.186.186m-2.955 2.702h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H8.074c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m0-2.728h2.119c.102 0 .185-.083.185-.186V6.204c0-.103-.083-.186-.185-.186H8.074c-.102 0-.185.083-.185.186v1.987c0 .103.083.186.185.186m-2.954 2.728h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H5.12c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m-2.955 0h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H2.165c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m11.817 2.702h2.119c.102 0 .186-.083.186-.185v-1.987c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.954 0h2.118c.103 0 .186-.083.186-.185v-1.987c0-.102-.083-.186-.186-.186h-2.118c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.955 0h2.119c.102 0 .185-.083.185-.185v-1.987c0-.102-.083-.186-.185-.186H8.074c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m-2.954 0h2.119c.102 0 .185-.083.185-.185v-1.987c0-.102-.083-.186-.185-.186H5.12c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185M23.99 9.87c-.156-.475-.544-.87-1.127-1.127-.514-.23-1.134-.272-1.748-.124-.132.03-.263.078-.388.136-.263-.807-.798-1.503-1.513-1.97-.84-.555-1.896-.708-2.94-.43-.19.05-.375.123-.553.21-.345-.733-.943-1.306-1.688-1.61-.83-.34-1.747-.323-2.593.048C10.636 5.34 9.9 6.208 9.53 7.243l-.116.33-.357.01c-1.133.023-2.2.47-2.977 1.258C5.234 9.68 4.79 10.74 4.79 11.87v.64H1.365C.61 12.51.002 13.118.002 13.87c0 .248.067.49.196.7.464.76 1.305 1.203 2.22 1.157h19.266c1.23-.05 2.227-1.077 2.302-2.316.038-.642-.236-1.264-.73-1.67-.34-.277-.8-.435-1.27-.456l-.28-.01.075-.27c.18-.62.247-1.278.188-1.933l-.008-.078z"/></svg><span class="tech-name">Docker</span></div>
+      <!-- AWS -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M14 9l-4 4 4 4" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none"></path></svg><span class="tech-name">AWS</span></div>
+      <!-- Azure -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><polygon points="3 19 8.5 4 14.5 9 19.5 4 21 7 14.5 19 3 19"/></svg><span class="tech-name">Azure</span></div>
+
+      <!-- Repeats for seamless scrolling -->
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12.002 2c-1.802 0-3.376.12-4.664.382-2.128.43-2.973 1.577-3.23 3.666-.3 2.454-.308 4.2-.008 6.643.27 2.2 1.34 3.036 3.486 3.32v1.54c0 2.26 1.83 4.102 4.102 4.102h1.666c2.267 0 4.105-1.83 4.105-4.102v-1.63c2.09-.283 3.123-1.127 3.42-3.234.3-2.452.31-4.2.01-6.64-.263-2.125-1.34-2.966-3.48-3.26C16.12 2.12 14.375 2 12.002 2zm-1.815 2.18c.556 0 1.004.45 1.004 1.005 0 .555-.448 1.003-1.004 1.003-.556 0-1.005-.448-1.005-1.003 0-.556.45-1.005 1.005-1.005zm5.72 10.985c.557 0 1.006.45 1.006 1.005 0 .556-.45 1.004-1.005 1.004-.556 0-1.005-.448-1.005-1.004 0-.555.45-1.005 1.005-1.005z"/></svg><span class="tech-name">Python</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M6.16 19.347c-.524-.044-.925-.333-1.173-.836-.188-.382-.236-.612-.236-1.144 0-.495.056-.76.248-1.142.18-.36.425-.662.774-.962.387-.333.682-.444 1.258-.475.405-.022.443-.016.346.044-.247.16-.48.45-.606.757-.123.3-.122.86.002 1.157.086.204.306.495.485.642.13.107.12.115-.098.077a2.533 2.533 0 0 1-.954-.374l-.248-.157.042.278c.092.624.472 1.108 1.077 1.373.197.085.452.146.702.164l.278.02-.296-.046zm3.033-1.637c-.368-.224-.593-.6-.593-.996 0-.317.078-.507.29-.714.286-.28.874-.467 1.344-.43.51.04.856.273 1.026.69.176.435.088.948-.224 1.3-.323.366-.757.51-1.258.414a1.765 1.765 0 0 1-.585-.274zm-5.63 2.597c.07-.156.126-.3.126-.32 0-.022-.294-.047-.655-.054-1.393-.028-2.65-.638-3.048-1.48-.152-.323-.195-.502-.195-.827 0-.395.074-.633.275-.9.3-.4.8-.622 1.542-.68.647-.05 1.385.044 1.83.228l.26.108-.22.09c-.58.24-.968.65-1.07 1.144-.06.287-.018.66.11 1.01.12.333.268.513.567.688.192.11.203.11.135-.015-.1-.19-.115-.49-.036-.788.12-.46.467-.852 1.054-1.185.344-.194.502-.224 1.116-.216.713.007.822.028 1.144.2.395.213.623.518.718.966.073.344.02.668-.168.995-.276.48-.737.77-1.488.932-.472.102-1.306.1-1.688-.004l-.234-.064.21-.03c.5-.07.97-.243 1.305-.482.268-.192.428-.403.498-.655.073-.265.045-.557-.083-.82-.09-.188-.22-.326-.407-.44-.31-.193-.846-.223-1.26-.07a1.69 1.69 0 0 0-.916.744c-.218.423-.178.895.105 1.25.132.164.336.317.518.384l.117.042-.162.012a4.426 4.426 0 0 1-1.128-.08zm5.545-9.923c-.3-.895-.815-1.956-1.143-2.36-.184-.226-.226-.237-.323-.1-.082.11-.085.18-.01.554.062.308.204.887.318 1.294l.128.455-.262.158c-.378.23-.746.545-.96.822l-.128.167-.023-.274c-.035-.427.05-1.312.18-1.895.127-.565.345-1.203.486-1.428.14-.223.238-.3.447-.354.343-.09.73.1 1.28.625.594.57 1.173 1.47 1.34 2.083.05.182.02.2-.18.1-.482-.24-.766-.34-.925-.268l-.132.06.002.396v.397l.192.052c.236.065.748.065.986 0 .285-.078.6-.28.847-.542.428-.456.634-1.026.547-1.52-.083-.464-.32-.988-.707-1.56C14.773 2.87 13.91 2 12.83 2c-.628 0-1.168.4-1.64 1.218-.55.955-.837 2.12-.916 3.73-.046.906.035 2.11.182 2.668.083.315.093.38.04.305-.125-.178-.445-.487-.665-.64a4.137 4.137 0 0 0-.962-.516l-.28-.093.242-.178c.362-.266.69-.73.83-1.16.07-.222.062-.25-.06-.184-.258.14-.648.164-1.066.066-.757-.176-1.332-.733-1.564-1.513-.086-.29-.1-.41-.07-.585l.032-.19-.074.195c-.172.443-.195 1.05-.06 1.57.172.673.57 1.258 1.107 1.636l.288.204-.265-.015c-.655-.038-1.254.127-1.748.483l-.22.158-.024-.267C7.45 6.96 8.356 5 9.497 5c.42 0 .502.1.28.324-.127.127-.37.495-.542.818a7.018 7.018 0 0 0-.61 2.015l-.067.49-.245.1c-.556.223-.88.665-.916 1.242a1.365 1.365 0 0 0 .524 1.2c.414.306 1.026.438 1.62.35l.235-.036-.088.196c-.347.78-.962 1.458-1.688 1.867l-.23.13-.08-.184c-.116-.27-.123-.3-.07-.308.188-.027.5-.187.7-.357a1.69 1.69 0 0 0 .553-1.34c.002-.553-.2-.907-.655-1.135a2.53 2.53 0 0 0-1.173-.207c-.495.034-.903.228-1.196.574-.294.348-.396.793-.284 1.244.116.472.456.918.916 1.206.27.17.652.285 1.01.305l.245.015-.224.113c-.49.25-.82.686-.888 1.175l-.018.136-.184.112a4.423 4.423 0 0 1-1.488-1.895l-.135-.357.245.015c.613.036 1.22-.09 1.7-.354.344-.19.5-.403.547-.736.07-.5-.132-1.026-.547-1.428-.48-.465-1.11-.645-1.748-.5-.262.06-.605.215-.84.382l-.18.128-.01-.266c-.035-1.08.435-2.26 1.218-3.084.285-.3.633-.564.915-.702l.246-.118-.18.06c-.502.164-1.026.545-1.42 1.042-.486.61-.758 1.348-.826 2.22l-.02.274.22-.204c.54-.492 1.196-.74 1.896-.714.61.023.955.19 1.173.57.17.294.195.63.076.994-.175.54-.64 1.026-1.185 1.244-.247.1-.648.13-1.01.077l-.248-.036.21-.19c.475-.436.757-.96.77-1.442.008-.344-.092-.544-.344-.68-.266-.145-.63-.16-.986-.046-.575.183-1.005.656-1.185 1.3-.086.305-.086.748.002 1.054.12.43.344.757.656.96.24.156.3.2.196.14-.15-.094-.37-.306-.486-.47-.215-.316-.27-.674-.184-1.144.116-.624.498-1.108 1.077-1.373.19-.085.44-.146.685-.164l.278-.02zm6.264 4.542c0 .485-.294.9-.766 1.135a2.53 2.53 0 0 1-1.173.207c-.495-.034-.903-.228-1.196-.574-.294-.348-.396-.793-.284-1.244.116-.472.456-.918.916-1.206.27-.17.652-.285 1.01-.305l.245-.015-.224-.113c-.49-.25-.82-.686-.888-1.175l-.018-.136-.184.112a4.423 4.423 0 0 0-1.488 1.895"/></svg><span class="tech-name">Java</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.26 13.91c-.96.09-1.92-.3-2.48-1.07-.63-.88-.63-2.39 0-3.26.54-.75 1.48-1.14 2.44-1.07.69.05 1.34.38 1.74.92l-1.03.77c-.24-.26-.64-.42-1-.41-.53-.02-.99.27-1.18.73-.29.7-.29 1.79 0 2.49.19.46.65.75 1.18.73.36.01.76-.15 1-.41l1.03.77c-.4.54-1.05.87-1.74.92zm7.42-3.1h-1.03v1.03h-1.03v-1.03h-1.03v-1.03h1.03v-1.03h1.03v1.03h1.03v1.03zm-.51-4.12h-1.03v1.03h-1.03v-1.03h-1.03v-1.03h1.03v-1.03h1.03v1.03h1.03v1.03z"/></svg><span class="tech-name">C#</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M22 12c0-1.1-.38-2.12-1.02-3 .64-.88 1.02-1.9 1.02-3 0-2.2-2.36-4-5.26-4-1.28 0-2.46.36-3.4 1-.94-.64-2.12-1-3.4-1C4.36 2 2 3.8 2 6c0 1.1.38 2.12 1.02 3C2.38 9.88 2 10.9 2 12c0 2.2 2.36 4 5.26 4 1.28 0 2.46-.36 3.4-1 .94.64 2.12 1 3.4 1 5.64 0 8-1.8 8-4zm-14.74 2c-1.92 0-3.48-1.12-3.48-2.5s1.56-2.5 3.48-2.5 3.48 1.12 3.48 2.5-1.56 2.5-3.48 2.5zm6.96 0c-1.92 0-3.48-1.12-3.48-2.5s1.56-2.5 3.48-2.5 3.48 1.12 3.48 2.5-1.56 2.5-3.48 2.5z"/></svg><span class="tech-name">React</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.78 15.35L11.53 9.47v6.62H9.86V7.91h1.67l6.25 7.89V7.91h1.67v9.44h-1.67z"/></svg><span class="tech-name">Next.js</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M14.314 0L2.3 12l3.6 3.6 12.015-12.015zM21.7 12l-3.6-3.6L6.086 20.414l3.6 3.6z"/></svg><span class="tech-name">Flutter</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2L3.5 6.9v9.8L12 22l8.5-5.3V6.9L12 2zm-1.8 14.5v-7l5.2 3.2-5.2 3.8z"/></svg><span class="tech-name">Node.js</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 5.58 2 10c0 4.14 3.96 7.54 9 7.96v4.04l4-4 2 .5c2.76 0 5-2.24 5-5s-2.24-5-5-5c-.34 0-.68.04-1 .1C15.28 5.6 13.78 2 12 2z"/></svg><span class="tech-name">MySQL</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10c0-1.42-.3-2.78-.83-4-.4-.9-.98-1.7-1.67-2.33C17.52 4.48 14.92 2 12 2zm1.5 15.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zm-5-3c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg><span class="tech-name">Postgres</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><path d="M13.983 11.078h2.119c.102 0 .186-.083.186-.185V8.906c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.954-5.43h2.118c.103 0 .186-.083.186-.186V3.475c0-.103-.083-.186-.186-.186h-2.118c-.103 0-.186.083-.186.186v1.987c0 .103.083.186.186.186m0 2.728h2.118c.103 0 .186-.083.186-.186V6.204c0-.103-.083-.186-.186-.186h-2.118c-.103 0-.186.083-.186.186v1.987c0 .103.083.186.186.186m-2.955 2.702h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H8.074c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m0-2.728h2.119c.102 0 .185-.083.185-.186V6.204c0-.103-.083-.186-.185-.186H8.074c-.102 0-.185.083-.185.186v1.987c0 .103.083.186.185.186m-2.954 2.728h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H5.12c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m-2.955 0h2.119c.102 0 .185-.083.185-.185V8.906c0-.102-.083-.186-.185-.186H2.165c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m11.817 2.702h2.119c.102 0 .186-.083.186-.185v-1.987c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.954 0h2.118c.103 0 .186-.083.186-.185v-1.987c0-.102-.083-.186-.186-.186h-2.118c-.103 0-.186.084-.186.186v1.987c0 .102.083.185.186.185m-2.955 0h2.119c.102 0 .185-.083.185-.185v-1.987c0-.102-.083-.186-.185-.186H8.074c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185m-2.954 0h2.119c.102 0 .185-.083.185-.185v-1.987c0-.102-.083-.186-.185-.186H5.12c-.102 0-.185.084-.185.186v1.987c0 .102.083.185.185.185M23.99 9.87c-.156-.475-.544-.87-1.127-1.127-.514-.23-1.134-.272-1.748-.124-.132.03-.263.078-.388.136-.263-.807-.798-1.503-1.513-1.97-.84-.555-1.896-.708-2.94-.43-.19.05-.375.123-.553.21-.345-.733-.943-1.306-1.688-1.61-.83-.34-1.747-.323-2.593.048C10.636 5.34 9.9 6.208 9.53 7.243l-.116.33-.357.01c-1.133.023-2.2.47-2.977 1.258C5.234 9.68 4.79 10.74 4.79 11.87v.64H1.365C.61 12.51.002 13.118.002 13.87c0 .248.067.49.196.7.464.76 1.305 1.203 2.22 1.157h19.266c1.23-.05 2.227-1.077 2.302-2.316.038-.642-.236-1.264-.73-1.67-.34-.277-.8-.435-1.27-.456l-.28-.01.075-.27c.18-.62.247-1.278.188-1.933l-.008-.078z"/></svg><span class="tech-name">Docker</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M14 9l-4 4 4 4" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none"></path></svg><span class="tech-name">AWS</span></div>
+      <div class="tech-item"><svg viewBox="0 0 24 24"><polygon points="3 19 8.5 4 14.5 9 19.5 4 21 7 14.5 19 3 19"/></svg><span class="tech-name">Azure</span></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT US SECTION
+       ========================================== -->
+  <section id="about" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Engineering Tomorrow's Digital Landscape</h2>
+        <p class="section-desc">We bridge the gap between high-level conceptual ideas and robust, production-grade enterprise software systems.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-text reveal" style="transition-delay: 0.1s;">
+          <div class="service-card glass" style="padding: 40px; border-radius: 28px;">
+            <h3 class="service-title" style="font-size: 1.5rem; margin-bottom: 20px;">Our Corporate Story</h3>
+            <p class="service-desc" style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">
+              We began as a close-knit collective of cloud architects and full-stack developers who were tired of seeing businesses deal with bloated, slow, and fragile software. We set out to establish an agency dedicated to clean engineering, rapid delivery, and gorgeous user experiences.
+            </p>
+            <p class="service-desc" style="font-size: 0.95rem; line-height: 1.7;">
+              Today, FusionCore Solutions functions as a global engineering partner, crafting robust digital platforms, API integration middleware, and intelligent automation systems for businesses looking to leap ahead.
+            </p>
+          </div>
+        </div>
+
+        <div class="why-items reveal" style="transition-delay: 0.2s;">
+          <!-- Mission -->
+          <div class="why-item glass">
+            <svg class="why-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+            <div>
+              <h4 class="why-item-title">Our Mission</h4>
+              <p class="why-item-desc">To equip expanding enterprises with secure, scalable, and responsive custom software platforms that amplify productivity and drive growth.</p>
+            </div>
+          </div>
+          <!-- Vision -->
+          <div class="why-item glass">
+            <svg class="why-icon" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            <div>
+              <h4 class="why-item-title">Our Vision</h4>
+              <p class="why-item-desc">To become the global gold standard for custom digital products, renowned for our clean architecture codebases and technical transparency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">Professional Capabilities</h2>
+        <p class="section-desc">We design and construct premium digital systems that streamline workflows, process high transaction loads, and scale businesses.</p>
+      </div>
+
+      <div class="services-grid reveal" style="transition-delay: 0.15s;">
+        <!-- 1. Custom Software -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: var(--primary);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>
+            <h3 class="service-title">Custom Software Dev</h3>
+            <p class="service-desc">Bespoke corporate platforms built to address your specific operations, eliminating bottlenecks.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">Python</span>
+            <span class="service-badge">Java Spring</span>
+            <span class="service-badge">C# .NET</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 2. Web Dev -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: var(--accent);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-desc">High-speed, SEO-optimized web products and dashboards utilizing modern single-page structures.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">Next.js</span>
+            <span class="service-badge">React</span>
+            <span class="service-badge">Tailwind CSS</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 3. Mobile App -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #eab308;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></div>
+            <h3 class="service-title">Mobile App Dev</h3>
+            <p class="service-desc">Responsive, single-codebase native mobile experiences deployed to both iOS and Android App stores.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">Flutter</span>
+            <span class="service-badge">React Native</span>
+            <span class="service-badge">Swift</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 4. Cloud Solutions -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #0ea5e9;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg></div>
+            <h3 class="service-title">Cloud Solutions</h3>
+            <p class="service-desc">Serverless deployment clusters, Docker container orchestration, and multi-region configurations.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">AWS</span>
+            <span class="service-badge">Azure</span>
+            <span class="service-badge">Docker</span>
+            <span class="service-badge">K8s</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 5. AI & Automation -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #10b981;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M12 2v9"></path><path d="M8 5h8"></path></svg></div>
+            <h3 class="service-title">AI & Automation</h3>
+            <p class="service-desc">Integration of Large Language Models (LLMs), robotic automation, and data indexing pipelines.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">PyTorch</span>
+            <span class="service-badge">OpenAI</span>
+            <span class="service-badge">LangChain</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 6. UI/UX Design -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #f43f5e;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><path d="M12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z"></path></svg></div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-desc">Interactive Figma wireframing, component-driven design systems, and user flow mapping.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">Figma</span>
+            <span class="service-badge">Design Systems</span>
+            <span class="service-badge">Prototyping</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 7. API Integration -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #6366f1;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></div>
+            <h3 class="service-title">API Integration</h3>
+            <p class="service-desc">Secure enterprise middleware interfaces linking legacy servers, escrow checkouts, and CRM networks.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">REST</span>
+            <span class="service-badge">gRPC</span>
+            <span class="service-badge">OAuth 2.0</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 8. IT Consulting -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #8b5cf6;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></div>
+            <h3 class="service-title">IT Consulting</h3>
+            <p class="service-desc">Technology roadmap audits, database diagnostics, and cloud cost management frameworks.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">Roadmap Audits</span>
+            <span class="service-badge">DB Diagnostics</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- 9. Software Maintenance -->
+        <div class="service-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #64748b;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></div>
+            <h3 class="service-title">Software Maintenance</h3>
+            <p class="service-desc">SLA-backed database indices checks, code package upgrades, and round-the-clock server health monitoring.</p>
+          </div>
+          <div class="service-badge-container">
+            <span class="service-badge">24/7 Monitoring</span>
+            <span class="service-badge">Backup Protocols</span>
+          </div>
+          <a href="#contact" class="service-link"><span>Request Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SOLUTIONS SECTION
+       ========================================== -->
+  <section id="solutions" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Solutions</span>
+        <h2 class="section-title">Digital Framework Blueprints</h2>
+        <p class="section-desc">Explore our custom production frameworks deployed across enterprise sectors, requiring no extra coding iterations.</p>
+      </div>
+
+      <div class="solutions-grid reveal" style="transition-delay: 0.15s;">
+        <!-- 1. Enterprise Solutions -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: var(--primary);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg></div>
+            <h3 class="service-title">Enterprise Solutions</h3>
+            <p class="service-desc">High-availability ERP and logistics systems designed for heavy concurrency, legacy integrations, and SOC2 audits.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>High Concurrency Limits</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>SOC2 Compliance aligned</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Logistics & Finance</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- 2. Business Solutions -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: var(--accent);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></div>
+            <h3 class="service-title">Business Solutions</h3>
+            <p class="service-desc">Custom reporting consoles, HR database systems, and dashboards that link disparate spreadsheet records.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Unified Console Layouts</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Role-based security rules</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Retailers & Expanding Firms</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- 3. Cloud Applications -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #f59e0b;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg></div>
+            <h3 class="service-title">Cloud Applications</h3>
+            <p class="service-desc">Distributed cache architectures and database setups optimized on AWS and Azure cloud spaces.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Auto-scaling Node Clusters</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Redis Caching layer</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Web Scale Platforms</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- 4. Digital Platforms -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #10b981;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></div>
+            <h3 class="service-title">Digital Platforms</h3>
+            <p class="service-desc">Multi-tenant e-commerce hubs and scheduling systems processing payments with sub-100ms response rates.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Sub-100ms API response</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Stripe checkout links</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Market Networks & Bookings</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- 5. Automation Systems -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #ec4899;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="15"></line><line x1="15" y1="9" x2="9" y2="15"></line></svg></div>
+            <h3 class="service-title">Automation Systems</h3>
+            <p class="service-desc">AI-based classification models and automated extraction scripts that streamline database updates.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Document parser scripts</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Robotic Sync Workers</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Legal Tech & Operations</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- 6. SaaS Products -->
+        <div class="solution-card glass glass-hover">
+          <div>
+            <div class="service-icon-box" style="color: #8b5cf6;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg></div>
+            <h3 class="service-title">SaaS Products</h3>
+            <p class="service-desc">Stripe billing integrations, multi-tenant schemas, user auth layers, and customizable dashboards.</p>
+          </div>
+          <ul class="solution-features">
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Recurring billing scripts</li>
+            <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Multi-tenant schema config</li>
+          </ul>
+          <div class="solution-meta">
+            <span>Target: Product Founders & SaaS</span>
+            <a href="#contact" class="service-link"><span>Inquire</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY CHOOSE FUSIONCORE
+       ========================================== -->
+  <section class="section-padding">
+    <div class="max-width-wrapper why-grid">
+      <div class="why-text reveal">
+        <span class="section-tag">Why Us</span>
+        <h2 class="section-title">High-Availability Product Engineering</h2>
+        <p class="section-desc">
+          We don't do templated websites. We build structured corporate assets configured to process transactions, aggregate log metrics, and index big data cleanly.
+        </p>
+        <a href="#about" class="btn-cta" style="width: fit-content;"><span>Read Company Story</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+      </div>
+
+      <div class="why-items reveal" style="transition-delay: 0.15s;">
+        <div class="why-item glass">
+          <svg class="why-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <div>
+            <h4 class="why-item-title">Technical Transparency</h4>
+            <p class="why-item-desc">No hidden dependencies. Complete typescript compiler compliance and cloud audit access.</p>
+          </div>
+        </div>
+        <div class="why-item glass">
+          <svg class="why-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <div>
+            <h4 class="why-item-title">SLA-Backed Execution</h4>
+            <p class="why-item-desc">Guaranteed latency bounds, platform uptimes, and 24/7 technical monitoring support.</p>
+          </div>
+        </div>
+        <div class="why-item glass">
+          <svg class="why-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <div>
+            <h4 class="why-item-title">Figma-to-Code Velocity</h4>
+            <p class="why-item-desc">Accelerated development sprints using pre-built component libraries and design tokens.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       OUR PROCESS TIMELINE
+       ========================================== -->
+  <section class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Process</span>
+        <h2 class="section-title">The Architecture Pipeline</h2>
+        <p class="section-desc">How we go from design architecture schemas to deployment servers.</p>
+      </div>
+
+      <div class="process-grid reveal" style="transition-delay: 0.15s;">
+        <!-- Step 1 -->
+        <div class="process-card glass">
+          <span class="process-num">01</span>
+          <h3 class="process-title">Audit & Schema mapping</h3>
+          <p class="process-desc">Mapping requirements, user metrics, and schema designs.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="process-card glass">
+          <span class="process-num">02</span>
+          <h3 class="process-title">UX Figma Wireframes</h3>
+          <p class="process-desc">Constructing high-fidelity mockups showing responsive viewports.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="process-card glass">
+          <span class="process-num">03</span>
+          <h3 class="process-title">Compilable Code Sprints</h3>
+          <p class="process-desc">Type-safe HTML, CSS, and JS development with continuous staging deploys.</p>
+        </div>
+        <!-- Step 4 -->
+        <div class="process-card glass">
+          <span class="process-num">04</span>
+          <h3 class="process-title">AWS Cloud Launch</h3>
+          <p class="process-desc">Container setup, database sync scripts, CDN checks, and launch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PORTFOLIO SECTION
+       ========================================== -->
+  <section id="portfolio" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Case Studies & Engineered Achievements</h2>
+        <p class="section-desc">Explore how we have engineered cloud networks, payment escrow systems, and automation scripts for organizations globally.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="portfolio-filters reveal" style="transition-delay: 0.1s;">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fintech">Fintech</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="ai-automation">AI & Automation</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid reveal" style="transition-delay: 0.2s;">
+        <!-- Project 1 -->
+        <div class="project-card-wrapper" data-category="fintech">
+          <div class="project-card glass" data-desc="An enterprise transaction routing engine handling over 50,000 requests per second. Built with an optimized Redis cache layer to bypass db locks, reducing payment failure rates by 78%." data-client="Global Finance Corp" data-techs="Next.js, FastAPI, Redis, PostgreSQL, Docker">
+            <div class="project-header">
+              <span class="project-cat">Fintech</span>
+              <span class="project-client">Global Finance Corp</span>
+            </div>
+            <h3 class="project-title">NovaPay Transaction Router</h3>
+            <p class="project-desc">An enterprise transaction routing engine handling over 50,000 requests per second. Built with an optimized Redis cache layer...</p>
+            <div class="project-techs">
+              <span class="service-badge">Next.js</span>
+              <span class="service-badge">FastAPI</span>
+              <span class="service-badge">Redis</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-metrics">12ms Latency | 99.999% SLA</span>
+              <button class="project-detail-btn"><span>View Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card-wrapper" data-category="cloud">
+          <div class="project-card glass" data-desc="A serverless telemetry dashboard aggregating logs from distributed Docker containers in real-time. Features custom SVG charts and automated WebSocket sync channels." data-client="Aether Logistics" data-techs="React, Node.js, WebSockets, AWS Cloud, TypeScript">
+            <div class="project-header">
+              <span class="project-cat">Cloud</span>
+              <span class="project-client">Aether Logistics</span>
+            </div>
+            <h3 class="project-title">AetherCloud Telemetry Terminal</h3>
+            <p class="project-desc">A serverless telemetry dashboard aggregating logs from distributed Docker containers in real-time. Features custom SVG charts...</p>
+            <div class="project-techs">
+              <span class="service-badge">React</span>
+              <span class="service-badge">WebSockets</span>
+              <span class="service-badge">AWS</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-metrics">Real-time WebSocket Sync</span>
+              <button class="project-detail-btn"><span>View Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card-wrapper" data-category="ai-automation">
+          <div class="project-card glass" data-desc="An automated document parsing pipeline for indexing and categorizing messy PDF scans. Integrates specialized optical OCR algorithms and LLM classifications to reduce auditing times." data-client="Apex Auditing" data-techs="Python, PyTorch, LangChain, Azure Cloud, OpenAI API">
+            <div class="project-header">
+              <span class="project-cat">AI & Automation</span>
+              <span class="project-client">Apex Auditing</span>
+            </div>
+            <h3 class="project-title">IntellectIndex Document AI</h3>
+            <p class="project-desc">An automated document parsing pipeline for indexing and categorizing messy PDF scans. Integrates optical OCR algorithms...</p>
+            <div class="project-techs">
+              <span class="service-badge">Python</span>
+              <span class="service-badge">LangChain</span>
+              <span class="service-badge">OpenAI</span>
+            </div>
+            <div class="project-meta-row">
+              <span class="project-metrics">99.4% Accuracy | Sub-second</span>
+              <button class="project-detail-btn"><span>View Details</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TELEMETRY STATS SECTION
+       ========================================== -->
+  <section class="stats">
+    <div class="max-width-wrapper stats-grid reveal">
+      <!-- Stat 1 -->
+      <div class="stat-card glass">
+        <div class="stat-icon" style="color: var(--primary);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg></div>
+        <span class="stat-value">99.99%</span>
+        <h3 class="stat-label">Platform Uptime</h3>
+        <span class="stat-sub">Guaranteed by SLA</span>
+      </div>
+      <!-- Stat 2 -->
+      <div class="stat-card glass">
+        <div class="stat-icon" style="color: var(--accent);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
+        <span class="stat-value">10M+</span>
+        <h3 class="stat-label">Active Users</h3>
+        <span class="stat-sub">On systems we built</span>
+      </div>
+      <!-- Stat 3 -->
+      <div class="stat-card glass">
+        <div class="stat-icon" style="color: #eab308;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+        <span class="stat-value">150+</span>
+        <h3 class="stat-label">Projects Delivered</h3>
+        <span class="stat-sub">Globally deployed</span>
+      </div>
+      <!-- Stat 4 -->
+      <div class="stat-card glass">
+        <div class="stat-icon" style="color: #10b981;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+        <span class="stat-value">100%</span>
+        <h3 class="stat-label">SOC2 & GDPR</h3>
+        <span class="stat-sub">Alignment Audit Passed</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TESTIMONIALS SLIDER SECTION
+       ========================================== -->
+  <section class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Tech Leaders Say</h2>
+      </div>
+
+      <div class="testimonial-card-container reveal" style="transition-delay: 0.15s;">
+        <div class="testimonial-slider glass">
+          <!-- Quotation SVG Mark -->
+          <svg class="slider-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          
+          <div class="slide-content-area">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide" style="display: block;">
+              <div class="stars" style="justify-content: center; margin-bottom: 12px;">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">"FusionCore Solutions completely overhauled our legacy transaction processing engine. The new serverless database design reduced operational overhead by 40% and handles 5x the traffic with ease."</p>
+              <div class="testimonial-author" style="margin-top: 16px;">
+                <h4>Sarah Jenkins</h4>
+                <p>VP of Engineering at <span>FintechFlow Inc.</span></p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide" style="display: none;">
+              <div class="stars" style="justify-content: center; margin-bottom: 12px;">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">"The custom AI model automation pipeline developed by their team has cut down our diagnostic indexing times from hours to fractions of a second. Their commitment to security compliance is top-tier."</p>
+              <div class="testimonial-author" style="margin-top: 16px;">
+                <h4>Dr. Aris Vance</h4>
+                <p>Chief Technology Officer at <span>Helix HealthTech</span></p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide" style="display: none;">
+              <div class="stars" style="justify-content: center; margin-bottom: 12px;">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">"We contracted FusionCore to engineer our real-time courier tracking platform. The responsive mobile application and optimized web console have received massive praise from our field force."</p>
+              <div class="testimonial-author" style="margin-top: 16px;">
+                <h4>Marcus Brody</h4>
+                <p>Founder & CEO at <span>ShipRapid Logistics</span></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls row -->
+          <div class="slider-actions">
+            <div class="slider-dots">
+              <button class="slider-dot active" data-index="0" aria-label="Slide 1"></button>
+              <button class="slider-dot" data-index="1" aria-label="Slide 2"></button>
+              <button class="slider-dot" data-index="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="slider-btns">
+              <button id="slider-prev" class="slider-arrow" aria-label="Previous Review">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button id="slider-next" class="slider-arrow" aria-label="Next Review">
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CAREERS SECTION
+       ========================================== -->
+  <section id="careers" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Careers</span>
+        <h2 class="section-title">Join Our Engineering Squad</h2>
+        <p class="section-desc">We are always looking for typescript architects and database optimizers. Explore our open positions below.</p>
+      </div>
+
+      <div class="careers-grid reveal" style="transition-delay: 0.15s;">
+        <!-- Job 1 -->
+        <div class="job-card glass">
+          <div class="job-details">
+            <div class="job-headline">
+              <h3 class="job-title">Senior Full-Stack Engineer</h3>
+              <span class="job-dept">Engineering</span>
+            </div>
+            <div class="job-meta-row">
+              <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Remote (India/Europe)</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Full-time</span>
+              <span><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>₹18L - ₹28L / year</span>
+            </div>
+          </div>
+          <a href="#contact" class="job-btn"><span>Apply Now</span><svg viewBox="0 0 24 24" style="width: 14px; height: 14px; stroke: currentColor;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="job-card glass">
+          <div class="job-details">
+            <div class="job-headline">
+              <h3 class="job-title">Cloud Infrastructure Architect</h3>
+              <span class="job-dept">DevOps</span>
+            </div>
+            <div class="job-meta-row">
+              <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>Remote (India/US)</span>
+              <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Full-time</span>
+              <span><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>₹22L - ₹32L / year</span>
+            </div>
+          </div>
+          <a href="#contact" class="job-btn"><span>Apply Now</span><svg viewBox="0 0 24 24" style="width: 14px; height: 14px; stroke: currentColor;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       BLOG INSIGHTS SECTION
+       ========================================== -->
+  <section class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Blog</span>
+        <h2 class="section-title">Engineering Journals</h2>
+        <p class="section-desc">Read our technical articles and research insights straight from our development pipelines.</p>
+      </div>
+
+      <div class="blog-grid reveal" style="transition-delay: 0.15s;">
+        <!-- Post 1 -->
+        <div class="blog-card glass">
+          <div>
+            <div class="blog-headline-row">
+              <span class="project-cat">Engineering</span>
+              <div class="blog-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg><span>July 14, 2026</span></div>
+            </div>
+            <h3 class="blog-title">Optimizing Next.js 15 Hydration</h3>
+            <p class="blog-excerpt">Deep dive into rendering boundaries, avoiding hydration mismatches, and utilizing React 19 compiler flags to shave seconds off your LCP metrics.</p>
+          </div>
+          <div class="blog-author-row">
+            <div class="author-avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></div>
+            <div class="author-info">
+              <h5>Aarav Mehta</h5>
+              <p>Principal Frontend Architect</p>
+            </div>
+          </div>
+          <div class="blog-meta-footer">
+            <span class="blog-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>6 min read</span>
+            <a href="#contact" class="service-link"><span>Read Post</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="blog-card glass">
+          <div>
+            <div class="blog-headline-row">
+              <span class="project-cat">Cloud</span>
+              <div class="blog-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg><span>July 08, 2026</span></div>
+            </div>
+            <h3 class="blog-title">Multi-Tenant Database Isolation</h3>
+            <p class="blog-excerpt">Best practices for organizing tenant schemas in PostgreSQL. We compare separate schema isolation with row-level security models.</p>
+          </div>
+          <div class="blog-author-row">
+            <div class="author-avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></div>
+            <div class="author-info">
+              <h5>Elena Rostova</h5>
+              <p>Lead DevOps Architect</p>
+            </div>
+          </div>
+          <div class="blog-meta-footer">
+            <span class="blog-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>8 min read</span>
+            <a href="#contact" class="service-link"><span>Read Post</span><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="section-padding">
+    <div class="max-width-wrapper">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Initiate Your Next Digital Breakthrough</h2>
+        <p class="section-desc">Drop us a line and our engineering architects will follow up within 24 hours.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info Channels & Map -->
+        <div class="contact-info reveal" style="transition-delay: 0.1s;">
+          <div class="contact-channels">
+            <!-- Channel 1 -->
+            <div class="contact-channel glass">
+              <div class="channel-icon"><svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+              <div class="channel-details">
+                <span class="channel-lbl">Phone Line</span>
+                <span class="channel-val">+91 (80) 4567-8900</span>
+              </div>
+            </div>
+            <!-- Channel 2 -->
+            <div class="contact-channel glass">
+              <div class="channel-icon"><svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></div>
+              <div class="channel-details">
+                <span class="channel-lbl">Secure Email</span>
+                <span class="channel-val">hello@fusioncoresolutions.com</span>
+              </div>
+            </div>
+            <!-- Channel 3 -->
+            <div class="contact-channel glass">
+              <div class="channel-icon"><svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+              <div class="channel-details">
+                <span class="channel-lbl">Headquarters</span>
+                <span class="channel-val">100 Tech Corridor, Suite 500, Bangalore, KA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mock Map -->
+          <div class="map-mockup glass">
+            <div class="map-details">
+              <h4>Interactive Map Location</h4>
+              <p>12.9716° N, 77.5946° E • Bangalore Tech Hub</p>
+              <a href="https://maps.google.com/?q=Bangalore" target="_blank" rel="noreferrer" class="map-btn">Open Google Maps</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Console -->
+        <div class="contact-form-container glass reveal" style="transition-delay: 0.2s;">
+          <form id="contact-form" class="contact-form">
+            <h3 class="form-title">Send a Secure Inquiry</h3>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Full Name</label>
+                <input type="text" id="form-name" required placeholder="Jane Doe">
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <input type="email" id="form-email" required placeholder="jane@company.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Subject Topic</label>
+              <input type="text" id="form-subject" required placeholder="e.g. Custom Software Architecture Review">
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Project Requirements</label>
+              <textarea id="form-message" rows="5" required placeholder="Detail database lock limits, scaling targets, or legacy systems..."></textarea>
+            </div>
+
+            <!-- Feedback Banner -->
+            <div id="success-banner" class="form-success-banner">
+              <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 3;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Message recorded locally! Thank you.</span>
+            </div>
+
+            <button type="submit" class="btn-form-submit">
+              <span>Submit Secure Inquiry</span>
+              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.5;"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="max-width-wrapper footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-img">
+            <img src="logo.jpg" alt="FusionCore Logo">
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">FusionCore</span>
+            <span class="logo-sub">Solutions</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          Engineering tomorrow's digital solutions today. We deliver enterprise-grade custom systems that scale.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">Custom Software</a></li>
+          <li><a href="#services">Web & Mobile Apps</a></li>
+          <li><a href="#services">Cloud Integrations</a></li>
+          <li><a href="#services">AI Solutions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Subscribe</h3>
+        <p class="footer-desc" style="margin-bottom: 12px;">Stay updated with our latest technology insights.</p>
+        <div class="footer-newsletter">
+          <div class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="email@company.com">
+            <button class="newsletter-btn" aria-label="Subscribe"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-width-wrapper footer-bottom">
+      <div class="footer-meta">
+        <span class="meta-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>hello@fusioncoresolutions.com</span>
+        <span class="meta-item"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>100 Tech Corridor, Bangalore</span>
+      </div>
+      <div class="footer-copyright">
+        <span>&copy; <span id="copyright-year">2026</span> FusionCore Solutions.</span>
+        <button id="back-to-top" class="back-to-top" aria-label="Back to Top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       DETAIL MODAL DIALOG OVERLAY
+       ========================================== -->
+  <div id="portfolio-modal" class="modal-overlay">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close-btn">Close [x]</button>
+      <span id="modal-category" class="modal-cat">Category</span>
+      <h2 id="modal-title" class="service-title" style="font-size: 1.5rem; margin-top: 10px;">Project Title</h2>
+      <p id="modal-desc" class="service-desc" style="font-size: 0.95rem; line-height: 1.6;"></p>
+
+      <div class="modal-summary-box">
+        <div class="summary-row">
+          <span>Client Organization:</span>
+          <span id="modal-client" class="summary-val-bold">Client Name</span>
+        </div>
+        <div class="summary-row">
+          <span>Performance Metrics:</span>
+          <span id="modal-metrics" class="summary-val-bold" style="color: var(--primary);">Metrics</span>
+        </div>
+        <div class="summary-row" style="flex-direction: column; gap: 6px;">
+          <span>Integrated Tech Stack:</span>
+          <div id="modal-techs" class="service-badge-container" style="margin-top: 6px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
